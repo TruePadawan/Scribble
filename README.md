@@ -1,15 +1,17 @@
 ## Scribble
 
-A cross-platform (windows/linux) infinite whiteboard
+Scribble is a cross-platform infinite canvas built with C#/.NET and Avalonia UI. It leverages SkiaSharp for hardware-accelerated rendering and supports real-time multi-user collaboration.
 
-### Tech Stack
+It features a couple of tools like:
+- Freeform
+- Eraser
+- Pan
+- Line
+- Ellipse
+- Rectangle
+- Text
+- Image
 
-- [C#/.NET](https://dotnet.microsoft.com/en-us/): Core (.NET 10)
-- [Avalonia UI](https://avaloniaui.net): For consistent cross-platform user interface (v12)
-- [Icons8](https://icons8.com): Icons
-- [SkiaSharp](https://skiasharp.com): Hardware-accelerated graphics rendering
-- [SignalR](https://dotnet.microsoft.com/en-us/apps/aspnet/signalr): Collaborative drawing
-- [Render + Docker](https://render.com/): Hosting the SignalR server
 
 <img width="1897" height="1025" alt="image" src="https://github.com/user-attachments/assets/86154d42-f365-4b0d-8da4-fb0cfffef199" />
 
